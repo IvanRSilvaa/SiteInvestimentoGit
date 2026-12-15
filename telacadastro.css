@@ -1,0 +1,132 @@
+
+:root{
+
+    --cor0:  rgb(20, 255, 255) 40%;
+    --cor1:  rgb(9, 228, 155)60%;
+
+}
+
+
+*{
+    width: 100%;
+    height: 100%;
+}
+header{
+    width: 100%;
+    height: 50px;
+    background:  var(--cor1);
+}
+nav{
+    width: 1200px;
+    margin: 0;
+display: flex;
+align-items: center;  
+
+
+}
+
+header nav a{
+    margin: 5px 15px 5px 15px;
+    padding: 4px;
+font-size: 20px;
+text-align: center;
+text-decoration: none;
+cursor: pointer;
+color: black;
+    width: 80px;
+    height: 30px;
+
+}
+
+header>nav>a:hover{
+
+    background:  var(--cor0);
+    color: white;
+    transition-duration: 0.5s;
+}
+
+
+header nav button{
+    width: 150px;
+    height: 30px;
+    margin: auto;
+    margin-left: 40%;
+}
+
+  
+
+main{
+height: 600px;
+background: linear-gradient( to bottom, var(--cor0), var( --cor1) );
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+article{
+display: flex;
+align-items: center;
+flex-direction: column;
+margin: 20px;
+
+}
+
+#Parte1{
+    width: 300px;
+    height: 300px;}
+
+#Parte1>img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#meio{
+    background-color: #14B5FF;
+    border-radius: 5px;
+    width: 250px;
+    height: 350px;
+}
+
+#Parte2{
+    width: 300px;
+    height: 300px;   
+}
+
+
+article>p{
+    width: 150px;
+    height: 20px;
+    margin-top: 25px;
+  
+}
+
+
+#DataNascimento{
+    width: 150px;
+    height: 30px;
+    margin-top: 25px;
+}
+
+#DataNascimento{
+    display: flex;
+    flex-direction: column;
+   
+    
+}
+
+#DataNascimento>input{
+    margin: 0;
+}
+
+footer{
+     background-color: rgba(252, 252, 252, 0.932);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}

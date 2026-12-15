@@ -1,0 +1,80 @@
+
+header{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(252, 252, 252, 0.932);
+}
+nav{
+    margin: 0;
+     display: flex;
+     justify-content: flex-start;   
+
+}
+
+header>nav>a{
+padding-top: 10px;
+width: 150px;
+font-size: 20px;
+text-decoration: none;
+cursor: pointer;
+color: black;
+
+}
+
+header>nav>button{
+    width: 150px;
+    height: 30px;
+    margin: auto;
+    margin-right: 50px;
+}
+
+#Home{
+    margin-left: 5%;
+}
+
+#Portifolio{
+margin-right: 40%;
+}
+
+main{
+    background: linear-gradient( to bottom, rgb(20, 255, 255) 40%, rgb(9, 228, 155)60%);
+height: 900px;
+width: 100%;   
+display: flex;
+justify-content: space-around;
+}
+  
+#ArtigoEsquerda{
+ height: 500px;
+    width: 50%;
+    padding: 15px;
+
+}
+
+#ArtigoDireita{
+    height: 500px;
+    width: 50%; 
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    font-size: 20px;
+}
+
+img{
+    width: 190px;
+    height: 130px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+footer{
+     background-color: rgba(252, 252, 252, 0.932);
+     width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,65 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.fundo-ondulado-animado {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden; /* Essencial para esconder as bordas da camada que se move */
+  
+  /* Fundo base: Degradê principal */
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Garante que o texto fique sempre na frente da animação */
+.fundo-ondulado-animado > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Camada invisível que contém as ondas e se movimenta */
+.fundo-ondulado-animado::before {
+  content: "";
+  position: absolute;
+  /* Faz a camada ser maior que a tela para não mostrar bordas vazias ao se mover */
+  top: -20%;
+  left: -20%;
+  width: 140%;
+  height: 140%;
+  z-index: 0;
+  pointer-events: none;
+
+  /* As ondas criadas com elipses suaves */
+  background-image: 
+    radial-gradient(ellipse 85% 40% at 80% 85%, rgba(255, 255, 255, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 95% 45% at 20% 90%, rgba(0, 210, 255, 0.12) 0%, transparent 65%),
+    radial-gradient(ellipse 75% 35% at 50% 75%, rgba(255, 255, 255, 0.05) 0%, transparent 75%);
+
+  /* Aplica a animação contínua (12 segundos, ida e volta suave) */
+  animation: flutuarOndas 12s ease-in-out infinite alternate;
+}
+
+/* Definição do movimento suave */
+@keyframes flutuarOndas {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(-3%, 2%) scale(1.04) rotate(1deg);
+  }
+  100% {
+    transform: translate(3%, -2%) scale(1.02) rotate(-1deg);
+  }
+}

@@ -1,0 +1,103 @@
+
+header{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(252, 252, 252, 0.932);
+}
+nav{
+    margin: 0;
+     display: flex;
+     justify-content: flex-start;   
+
+}
+
+header>nav>a{
+padding-top: 10px;
+width: 150px;
+font-size: 20px;
+text-decoration: none;
+cursor: pointer;
+color: black;
+
+}
+
+header>nav>button{
+    width: 150px;
+    height: 30px;
+    margin: auto;
+    margin-right: 50px;
+}
+
+#Home{
+    margin-left: 5%;
+}
+
+#Portifolio{
+margin-right: 40%;
+}
+
+main{
+    background: linear-gradient( to bottom, rgb(20, 255, 255) 40%, rgb(9, 228, 155)60%);
+height: 550px;
+width: 100%;   
+display: flex;
+justify-content: space-around;
+}
+  
+#Artigo{
+    display: flex;
+    justify-content: space-around;
+    width: 700px;
+    height:  550px;
+    padding: 10px;
+    margin-top: 60px;
+}
+
+h1{
+    font-size: 20px;
+    margin: 0px;
+}
+p{
+    padding: 5px;
+    margin-top: 10px;
+}
+
+section{
+    background-color: aquamarine;
+    width: 400px;
+    height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  padding: 25px;
+  border-radius: 15px;
+}
+
+button{
+    background-color: aqua;
+    border-radius: 10px;
+    width: 80px;
+    height: 30px;
+}
+
+#SecaoGratuito{
+    
+}
+
+#SecaoMedia{
+margin-right: 40px;
+margin-left: 40px;
+}
+
+#SecaoAvancada{
+     
+}
+
+footer{
+     background-color: rgba(252, 252, 252, 0.932);
+     width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
